@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  
+  <title>Frontend Mentor | Intro section with dropdown navigation</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Epilogue:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <!-- <style>
+    .attribution { font-size: 11px; text-align: center; }
+    .attribution a { color: hsl(228, 45%, 44%); }
+  </style> -->
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body>
+  <header class="mx-auto w-11/12 container py-6">
+  
+    <div class="flex flex-row justify-between">
+      <div class="flex flex-row items-center gap-6">
+        <img src="./images/logo.svg" alt="">
+        <nav class="hidden md:flex gap-8">
+           <div class="flex flex-row items-center"><a href="#">Features</a> <img src="./images/icon-arrow-down.svg" alt=""></div>
+          <div class="flex flex-row items-center"><a href="#">Company</a> <img src="./images/icon-arrow-down.svg" alt=""></div>
+         <a href="#">Careers</a>
+         <a href="#">About</a>
+       </nav>
+      </div>
+      
+      <div>
+        <img class="md:hidden"  src="/images/icon-menu.svg" alt="">
+        <ul class="hidden md:flex md:gap-5 items-center">
+           <li><a href="">login</a></li>
+           <button class="border py-3 px-5 rounded-[10px]" ><a href="">Register</a></button>
+        </ul>
+      </div>
+      
+      </div>
+  </header>
+  <main class="container mx-auto md:w-11/12 ">
+  
+ 
+
+    <div class="flex flex-col md:gap-23 md:flex-row-reverse md:justify-center md:items-center pt-0 md:mt-20 lg:px-25">
+    <div class="max-w-[100%]">
+      <img class="block md:hidden" src="./images/image-hero-mobile.png" alt="">
+      <img class="hidden md:block md:max-w-[350px] lg:max-w-[500px]" src="./images/image-hero-desktop.png" alt="">
+    </div>
+    <div class="flex flex-col text-center md:justify-center gap-6 md:text-left ">
+      <h2 class="font-bold text-[35px] lg:text-8xl lg:w-[580px] pr-6 font-Epilogue ">Make remote work</h2>
+      <p class="lg:w-90 lg:w-130 text-[22px]"> 
+         Get your team in sync, no matter your location. Streamline processes, 
+         create team rituals, and watch productivity soar.
+      </p>
+     <div>
+       <button class="bg-black mx-auto text-white py-3 px-7 rounded-lg cursor-pointer md:mx-0l g:ml-0 lg:px-15 lg:py-5">Learn more</button>
+     </div>
+
+
+    <div class="grid grid-cols-4 gap-4 mx-3 md:mx-0  py-6 mt-6 md:ml-5 md:pt-30 lg:py-0 lg:pt-45 ">
+      <img src="./images/client-databiz.svg" alt=""> 
+      <img src="./images/client-audiophile.svg" alt=""> 
+      <img src="./images/client-meet.svg" alt=""> 
+      <img src="./images/client-maker.svg" alt="">
+    </div>
+
+   </div>
+   </div>
+  
+  </main>
+
+
+
+
+
+
+  
+  
+  
+<!--   
+
+  
+  
+
+  
+
+ 
+
+  
+  
+  <div class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank">Frontend Mentor</a>. 
+    Coded by <a href="#">Your Name Here</a>.
+  </div> -->
+</body>
+</html>
